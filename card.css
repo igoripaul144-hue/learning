@@ -1,0 +1,71 @@
+body {
+    background-color:hsl(217, 54%, 11%) ;
+    font-size: 18px;
+    font-family: "outfit";
+  
+}
+main {
+    background-color: hsl(216, 50%, 16%);
+    justify-self: center;
+    border-radius: 34px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    align-content: center;
+    justify-content: center;
+    display: grid;
+}
+#position {
+    max-width: 100%;
+    height: auto;
+    width: 350px;
+    border-radius: 16px;
+    justify-self: center;
+}
+h1 {
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+}
+#intro {
+    color:hsl(215, 32%, 27%) ;
+}
+.score {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    
+}
+#amount {
+    color:hsl(178, 100%, 50%) ;
+}
+#time {
+    color:hsl(215, 51%, 70%) ;
+
+}
+    .user{
+   
+    gap: 2px;
+    font-weight: bold;
+    justify-content: center;
+    
+    
+
+}
+#ui /*the picture*/ {
+    border-radius: 50%;
+    border: 2px solid white;
+    width: 45px;
+
+} 
+#creater  {
+    color: hsl(215, 32%, 27%) ;
+    
+
+}
+#name {
+    color: white;
+}
+.attribution {
+    color: white;
+}
+
